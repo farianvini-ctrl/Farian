@@ -1,0 +1,8 @@
+{
+  "name": "Nexus Optimizer 2.0",
+  "description": "Panel de optimización y calibrador de sensibilidad VIP Regedit 2.0 para dar todo rojo en Free Fire Mobile con simulación interactiva.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
